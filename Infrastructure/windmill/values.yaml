@@ -1,0 +1,39 @@
+# Disable the bundled demo PostgreSQL
+postgresql:
+  enabled: false
+
+windmill:
+  baseDomain: windmill.example.com
+  baseProtocol: https
+  appReplicas: 1
+  # Use the externally-managed Kubernetes secret for the DB URL
+  databaseUrlSecretName: "windmill-db-secret"
+  databaseUrlSecretKey: url
+
+  workerGroups:
+    - name: "default"
+      replicas: 3
+      serviceAccountName: "windmill-benchmark"
+      volumes:
+        - name: benchmark
+          persistentVolumeClaim:
+            claimName: benchmark-suite-pvc
+            readOnly: true
+      volumeMounts:
+        - name: benchmark
+          mountPath: /benchmark
+          readOnly: true
+    - name: "native"
+      replicas: 1
+
+ingress:
+  enabled: true
+  className: "traefik"
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-ionos
+    traefik.ingress.kubernetes.io/router.entrypoints: websecure
+    traefik.ingress.kubernetes.io/router.tls: "true"
+  tls:
+    - hosts:
+        - windmill.example.com
+      secretName: windmill-tls

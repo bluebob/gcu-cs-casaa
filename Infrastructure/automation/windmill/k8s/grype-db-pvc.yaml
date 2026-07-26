@@ -1,0 +1,13 @@
+# Last changed: 2026-05-18 16:33
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: grype-db-cache
+  namespace: anchore
+spec:
+  storageClassName: csi-rbd-sc
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 2Gi

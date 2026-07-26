@@ -1,0 +1,74 @@
+# Last changed: 2026-05-18 16:33
+# windmill/k8s/windmill-benchmark-rbac.yaml
+# ServiceAccount and RBAC permissions for Windmill worker pods to:
+#   - Create and monitor kaniko Jobs in scanner namespaces
+#   - Create and manage ConfigMaps in the anchore namespace (for grype-scan-script)
+#   - Read pod metrics via metrics-server
+# Apply with:
+# kubectl apply -f windmill/k8s/windmill-benchmark-rbac.yaml
+# kubectl patch deployment windmill-workers-default -n automation --type=json \
+# -p='[{"op":"add","path":"/spec/template/spec/serviceAccountName","value":"windmill-benchmark"}]'
+# kubectl rollout status deployment windmill-workers-default -n automation
+
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: windmill-benchmark
+  namespace: automation
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: windmill-benchmark
+rules:
+  - apiGroups: ["batch"]
+    resources: ["jobs"]
+    verbs: ["create", "get", "watch", "list", "delete"]
+  - apiGroups: [""]
+    resources: ["pods", "pods/log"]
+    verbs: ["get", "watch", "list"]
+  - apiGroups: ["metrics.k8s.io"]
+    resources: ["pods"]
+    verbs: ["get", "list"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: windmill-benchmark
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: windmill-benchmark
+subjects:
+  - kind: ServiceAccount
+    name: windmill-benchmark
+    namespace: automation
+---
+# Namespace-scoped permissions for Grype (step2b): ConfigMap management and secret reads
+# in the anchore namespace only.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: windmill-benchmark-grype
+  namespace: anchore
+rules:
+  - apiGroups: [""]
+    resources: ["configmaps"]
+    verbs: ["create", "get", "update", "patch"]
+  - apiGroups: [""]
+    resources: ["secrets"]
+    verbs: ["get"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: windmill-benchmark-grype
+  namespace: anchore
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: windmill-benchmark-grype
+subjects:
+  - kind: ServiceAccount
+    name: windmill-benchmark
+    namespace: automation

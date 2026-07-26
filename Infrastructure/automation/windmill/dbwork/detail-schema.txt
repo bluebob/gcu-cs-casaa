@@ -1,0 +1,16 @@
+                               Table "public.detail"
+   Column    |  Type   | Collation | Nullable |              Default               
+-------------+---------+-----------+----------+------------------------------------
+ id          | integer |           | not null | nextval('detail_id_seq'::regclass)
+ run_id      | uuid    |           | not null | 
+ scanner     | text    |           | not null | 
+ llm_source  | text    |           | not null | 
+ language    | text    |           | not null | 
+ cve_id      | text    |           | not null | 
+ base_image  | text    |           | not null | 
+ is_baseline | boolean |           | not null | false
+ notes       | text    |           |          | 
+ found       | text[]  |           |          | 
+Indexes:
+    "detail_pkey" PRIMARY KEY, btree (id)
+

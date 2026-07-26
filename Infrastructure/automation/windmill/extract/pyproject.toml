@@ -1,0 +1,9 @@
+[project]
+name = "extract"
+version = "0.1.0"
+description = "Extract Trivy CVE data"
+requires-python = ">=3.8"
+dependencies = [
+    "requests",
+    "psycopg2-binary",
+]

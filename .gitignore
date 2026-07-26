@@ -149,6 +149,8 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+*.env
 .envrc
 .venv
 env/
@@ -240,3 +242,24 @@ Thumbs.db
 venv
 node_modules
 .sass-cache
+
+# Terraform
+*.tfvars
+*.tfvars.json
+*.auto.tfvars
+*.secrets.*
+terraform.tfstate*
+.terraform/
+
+# Crypto
+*.pem
+*.key
+*.pfx
+*.crt
+
+# Local config
+*.local.*
+
+# Degree Project Sanitization
+.claude/
+FILE-SANITISE.md

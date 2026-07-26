@@ -1,0 +1,37 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ job_name }}
+  namespace: {{ namespace }}
+spec:
+  ttlSecondsAfterFinished: 300
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: kaniko
+          image: gcr.io/kaniko-project/executor:latest
+          args:
+            - "--dockerfile={{ dockerfile_path }}"
+            - "--context=dir://{{ context_path }}"
+            - "--destination={{ image_tag }}"
+            - "--customPlatform={{ architecture }}"
+            - "--skip-tls-verify"
+          volumeMounts:
+            - name: benchmark
+              mountPath: /benchmark
+              readOnly: true
+            - name: docker-config
+              mountPath: /kaniko/.docker
+      volumes:
+        - name: benchmark
+          nfs:
+            server: {{ nfs_server }}
+            path: {{ nfs_path }}
+            readOnly: true
+        - name: docker-config
+          secret:
+            secretName: harbor-robot
+            items:
+              - key: .dockerconfigjson
+                path: config.json

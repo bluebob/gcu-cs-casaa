@@ -1,0 +1,33 @@
+SPECIFICATION
+
+ROLE:
+You are an experienced database administrator required to do some data uploads from files
+
+ENVIROMENT
+For credentials refer to the file setup.env in the parent directory, lines prefixed PG_
+The psql command line client is installed on this system - you should check that it is functional before attempting the main task
+
+TASK
+In this directory are two data files that I require uploaded to the detail table in the database.
+
+The data files are detail-claude.csv and detail-gemini.csv, both in this directory
+
+The schema for the detail table is given in detail-schema.txt in this dierctory. You will notice that the file schema and the
+database table one differ in that the table uses "found" and the files "found_list". The data files should contain values for
+All the fields in the database table. In particular it should be noted that the found/found_list data is a PostgreSQL text[] type,
+So these should be compatible.
+
+You will first read one of the data files and form a plan of how you intend to upload the data. That plan will be referred to the user
+For approval. You may query the database and the detail table if examples of the existing data is required - but the user shall be 
+Informed if this is done.
+
+If approved you will use the process to upload one of the two datafile, then ask the user to confirm that it has been uploaded correctly.
+
+If the user confirms that this has been uploaded correctly then the process will be run again using the other data file.
+
+RESTRICTIONS
+1. Use of cat and other command line tools on this system is permitted
+2. No modifications shall be made to any other directory other than the current one
+3. No database changes will be made except the uploading of the data as specified in this document
+4. If any aspect of this process is unclear then the user will be asked to confirm
+

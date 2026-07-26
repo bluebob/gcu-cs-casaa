@@ -1,0 +1,31 @@
+# Last changed: 2026-05-19 16:09
+# Apply grype-db-pvc.yaml before this job.
+# Re-run whenever the Grype DB needs a manual refresh; the ttl cleans it up automatically.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: grype-db-init
+  namespace: anchore
+spec:
+  ttlSecondsAfterFinished: 300
+  template:
+    spec:
+      restartPolicy: Never
+      securityContext:
+        runAsUser: 0
+      containers:
+        - name: grype-db-init
+          image: bluebobx/grype-scanner:0.112.0
+          command: ["grype", "db", "update"]
+          env:
+            - name: GRYPE_DB_CACHE_DIR
+              value: /grype-db
+            - name: GRYPE_DB_UPDATE_URL
+              value: https://grype.anchore.io/databases
+          volumeMounts:
+            - name: grype-db
+              mountPath: /grype-db
+      volumes:
+        - name: grype-db
+          persistentVolumeClaim:
+            claimName: grype-db-cache

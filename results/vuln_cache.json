@@ -1,0 +1,968 @@
+{
+  "GHSA-8mr5-h28g-36qx": [
+    "CVE-2017-9787"
+  ],
+  "GHSA-765j-9r45-w2q2": [
+    "CVE-2025-58065"
+  ],
+  "GHSA-rc42-6c7j-7h5r": [
+    "CVE-2025-22235"
+  ],
+  "GHSA-r9hx-vwmv-q579": [
+    "CVE-2022-40897"
+  ],
+  "GHSA-8qq5-rm4j-mr97": [
+    "CVE-2026-23745"
+  ],
+  "GHSA-wp4h-pvgw-5727": [
+    "CVE-2019-0230"
+  ],
+  "GHSA-hgjh-9rj2-g67j": [
+    "CVE-2024-22259"
+  ],
+  "GHSA-3xgq-45jj-v275": [
+    "CVE-2024-21538"
+  ],
+  "GHSA-4v7x-pqxf-cx7m": [
+    "CVE-2023-45288"
+  ],
+  "GHSA-37ch-88jc-xwx2": [
+    "CVE-2026-4867"
+  ],
+  "GHSA-9hjg-9r4m-mvj7": [
+    "CVE-2024-47081"
+  ],
+  "GHSA-5mg8-w23w-74h3": [
+    "CVE-2020-8908"
+  ],
+  "GHSA-wp53-j4wj-2cfg": [
+    "CVE-2026-24486"
+  ],
+  "GHSA-vfww-5hm6-hx2j": [
+    "CVE-2025-55754"
+  ],
+  "GHSA-3xh2-74w9-5vxm": [
+    "CVE-2020-27813"
+  ],
+  "GHSA-vfmq-68hx-4jfw": [
+    "CVE-2026-41066"
+  ],
+  "GHSA-564r-hj7v-mcr5": [
+    "CVE-2023-20861"
+  ],
+  "GHSA-729q-fcgp-r5xh": [
+    "CVE-2023-41835"
+  ],
+  "GHSA-g8pj-r55q-5c2v": [
+    "CVE-2023-42795"
+  ],
+  "GHSA-gqp3-2cvr-x8m3": [
+    "CVE-2025-48989"
+  ],
+  "GHSA-8vj2-vxx3-667w": [
+    "CVE-2022-22817"
+  ],
+  "GHSA-hgrr-935x-pq79": [
+    "CVE-2025-61795"
+  ],
+  "GHSA-p66x-2cv9-qq3v": [
+    "CVE-2014-0114"
+  ],
+  "GHSA-v725-9546-7q7m": [
+    "CVE-2025-21613"
+  ],
+  "GHSA-69ch-w2m2-3vjp": [
+    "CVE-2022-32149"
+  ],
+  "GHSA-q34m-jh98-gwm2": [
+    "CVE-2024-49767"
+  ],
+  "GHSA-fw5r-6m3x-rh7p": [
+    "CVE-2024-45314"
+  ],
+  "GHSA-558x-2xjg-6232": [
+    "CVE-2022-22950"
+  ],
+  "GHSA-w73w-5m7g-f7qc": [
+    "CVE-2020-26160"
+  ],
+  "GHSA-7phw-cxx7-q9vq": [
+    "CVE-2023-20860"
+  ],
+  "TEMP-0517018-A83CE6": [],
+  "GHSA-pp6c-gr5w-3c5g": [
+    "CVE-2026-42561"
+  ],
+  "GHSA-jmp9-x22r-554x": [
+    "CVE-2025-41249"
+  ],
+  "GHSA-8ghj-p4vj-mr35": [
+    "CVE-2023-44271"
+  ],
+  "GHSA-xvch-5gv4-984h": [
+    "CVE-2021-44906"
+  ],
+  "GHSA-wwpq-f5c3-7hvx": [
+    "CVE-2026-40973"
+  ],
+  "GHSA-87hc-h4r5-73f7": [
+    "CVE-2026-21860"
+  ],
+  "GHSA-qw6h-vgh9-j6wx": [
+    "CVE-2024-43796"
+  ],
+  "GHSA-25xr-qj8w-c4vf": [
+    "CVE-2025-53506"
+  ],
+  "GHSA-vxf7-qj7q-83fh": [
+    "CVE-2026-22746"
+  ],
+  "GHSA-j288-q9x7-2f5v": [
+    "CVE-2025-48924"
+  ],
+  "GHSA-q9hv-hpm4-hj6x": [
+    "CVE-2026-1229"
+  ],
+  "GHSA-p6mc-m468-83gw": [
+    "CVE-2020-8203"
+  ],
+  "GHSA-jfh8-c2jp-5v3q": [
+    "CVE-2021-44228"
+  ],
+  "GHSA-4wp7-92pw-q264": [
+    "CVE-2025-22233"
+  ],
+  "GHSA-xf96-w227-r7c4": [
+    "CVE-2023-20883"
+  ],
+  "GHSA-wm9w-rjj3-j356": [
+    "CVE-2024-34750"
+  ],
+  "GHSA-7r82-7xv7-xcpj": [
+    "CVE-2020-13956"
+  ],
+  "GHSA-3xc5-wrhm-f963": [
+    "CVE-2026-41506"
+  ],
+  "GHSA-2f88-5hg8-9x2x": [
+    "CVE-2021-26291"
+  ],
+  "GHSA-qpx9-hpmf-5gmw": [
+    "CVE-2026-27601"
+  ],
+  "GHSA-pxg6-pf52-xh8x": [
+    "CVE-2024-47764"
+  ],
+  "GHSA-fh63-4r66-jc7v": [
+    "CVE-2020-13959"
+  ],
+  "GHSA-23c5-xmqv-rm74": [
+    "CVE-2026-27904"
+  ],
+  "GHSA-2rmj-mq67-h97g": [
+    "CVE-2024-38809"
+  ],
+  "GHSA-rv95-896h-c2vc": [
+    "CVE-2024-29041"
+  ],
+  "GHSA-2qrg-x229-3v8q": [
+    "CVE-2019-17571"
+  ],
+  "GHSA-rg58-xhh7-mqjw": [
+    "CVE-2025-66675"
+  ],
+  "GHSA-767j-jfh2-jvrc": [
+    "CVE-2019-17569"
+  ],
+  "GHSA-c3h9-896r-86jm": [
+    "CVE-2021-3121"
+  ],
+  "GHSA-mq26-g339-26xf": [
+    "CVE-2023-5752"
+  ],
+  "GHSA-8f6x-v685-g2xc": [
+    "CVE-2023-34149"
+  ],
+  "GHSA-q3v6-hm2v-pw99": [
+    "CVE-2024-38827"
+  ],
+  "GHSA-w3c8-7r8f-9jp8": [
+    "CVE-2024-38828"
+  ],
+  "GHSA-crhj-59gh-8x96": [
+    "CVE-2026-45571"
+  ],
+  "GHSA-78wr-2p64-hpwj": [
+    "CVE-2024-47554"
+  ],
+  "GHSA-p836-389h-j692": [
+    "CVE-2016-4437"
+  ],
+  "GHSA-jcwr-x25h-x5fh": [
+    "CVE-2022-4245"
+  ],
+  "GHSA-wrvr-8mpx-r7pp": [
+    "CVE-2017-16138"
+  ],
+  "GHSA-4xh5-x5gv-qwph": [
+    "CVE-2025-8869"
+  ],
+  "GHSA-2j39-qcjm-428w": [
+    "CVE-2023-50164"
+  ],
+  "GHSA-mc84-pj99-q6hh": [
+    "CVE-2021-36090"
+  ],
+  "GHSA-6hcq-hmm3-jj3c": [
+    "CVE-2026-22735"
+  ],
+  "GHSA-qffp-2rhf-9h96": [
+    "CVE-2026-29786"
+  ],
+  "GHSA-rgv9-q543-rqg4": [
+    "CVE-2022-42004"
+  ],
+  "GHSA-c8rr-9gxc-jprv": [
+    "CVE-2026-32875"
+  ],
+  "GHSA-57j2-w4cx-62h2": [
+    "CVE-2020-36518"
+  ],
+  "GHSA-fccv-jmmp-qg76": [
+    "CVE-2023-46589"
+  ],
+  "GHSA-v94h-hvhg-mf9h": [
+    "CVE-2023-34053"
+  ],
+  "GHSA-2rvv-w9r2-rg7m": [
+    "CVE-2021-24122"
+  ],
+  "GHSA-wg35-8jpf-2xv3": [
+    "CVE-2026-22741"
+  ],
+  "GHSA-vv7r-c36w-3prj": [
+    "CVE-2025-48976"
+  ],
+  "GHSA-4773-3jfm-qmx3": [
+    "CVE-2026-22737"
+  ],
+  "GHSA-wxqc-pxw9-g2p8": [
+    "CVE-2023-20863"
+  ],
+  "GHSA-6phf-73q6-gh87": [
+    "CVE-2019-10086"
+  ],
+  "GHSA-jhf3-xxhw-2wpp": [
+    "CVE-2026-34165"
+  ],
+  "TEMP-0290435-0B57B5": [],
+  "GHSA-563x-q5rq-57qp": [
+    "CVE-2026-24880"
+  ],
+  "GHSA-65fg-84f6-3jq3": [
+    "CVE-2022-23305"
+  ],
+  "GHSA-7g45-4rm6-3mm3": [
+    "CVE-2023-2976"
+  ],
+  "GHSA-8vhq-qq4p-grq3": [
+    "CVE-2017-1000487"
+  ],
+  "DLA-4403-1": [],
+  "GHSA-x4m4-345f-5h5g": [
+    "CVE-2026-34487"
+  ],
+  "GHSA-v845-jxx5-vc9f": [
+    "CVE-2023-43804"
+  ],
+  "GHSA-73rr-hh4g-fpgx": [
+    "CVE-2026-24001"
+  ],
+  "GHSA-j5w8-q4qc-rx2x": [
+    "CVE-2025-58181"
+  ],
+  "GHSA-gm62-xv2j-4w53": [
+    "CVE-2025-66418"
+  ],
+  "GHSA-3p8v-w8mr-m3x8": [
+    "CVE-2024-47883"
+  ],
+  "GHSA-99pm-ch96-ccp2": [
+    "CVE-2025-32962"
+  ],
+  "GHSA-wmwf-9ccg-fff5": [
+    "CVE-2025-55752"
+  ],
+  "GHSA-2xpw-w6gg-jr37": [
+    "CVE-2025-66471"
+  ],
+  "GHSA-45x7-px36-x8w8": [
+    "CVE-2023-48795"
+  ],
+  "GHSA-8rrh-rw8j-w5fx": [
+    "CVE-2026-24049"
+  ],
+  "GHSA-rhx6-c78j-4q9w": [
+    "CVE-2024-52798"
+  ],
+  "GHSA-4374-p667-p6c8": [
+    "CVE-2023-39325"
+  ],
+  "GHSA-vvpx-j8f3-3w6h": [
+    "CVE-2022-41723"
+  ],
+  "GHSA-c38f-wx89-p2xg": [
+    "CVE-2026-44660"
+  ],
+  "GHSA-6hg6-v5c8-fphq": [
+    "CVE-2026-34477"
+  ],
+  "GHSA-qwmp-2cf2-g9g6": [
+    "CVE-2022-40898"
+  ],
+  "GHSA-9cmq-m9j5-mvww": [
+    "CVE-2024-38808"
+  ],
+  "GHSA-fpj8-gq4v-p354": [
+    "CVE-2025-66614"
+  ],
+  "GHSA-wc4r-xq3c-5cf3": [
+    "CVE-2025-49125"
+  ],
+  "GHSA-wr62-c79q-cv37": [
+    "CVE-2025-52520"
+  ],
+  "GHSA-xqfj-vm6h-2x34": [
+    "CVE-2021-35517"
+  ],
+  "GHSA-qw64-3x98-g7q2": [
+    "CVE-2026-44973"
+  ],
+  "GHSA-29vq-49wr-vm6x": [
+    "CVE-2026-27199"
+  ],
+  "GHSA-r5fr-rjxr-66jc": [
+    "CVE-2026-4800"
+  ],
+  "GHSA-gx5v-xp9w-j4cg": [
+    "CVE-2026-41284"
+  ],
+  "GHSA-6vgw-5pg2-w6jp": [
+    "CVE-2026-1703"
+  ],
+  "GHSA-6rw7-vpxm-498p": [
+    "CVE-2025-15284"
+  ],
+  "GHSA-6fmv-xxpf-w3cw": [
+    "CVE-2025-67030"
+  ],
+  "GHSA-j77q-2qqg-6989": [
+    "CVE-2017-5638"
+  ],
+  "GHSA-38jv-5279-wg99": [
+    "CVE-2026-21441"
+  ],
+  "GHSA-7jqf-v358-p8g7": [
+    "CVE-2024-38286"
+  ],
+  "GHSA-6v73-fgf6-w5j7": [
+    "CVE-2022-22963"
+  ],
+  "GHSA-jjg7-2v4v-x38h": [
+    "CVE-2024-3651"
+  ],
+  "GHSA-ccgv-vj62-xf9h": [
+    "CVE-2024-22243"
+  ],
+  "GHSA-9m3c-qcxr-9x87": [
+    "CVE-2026-25854"
+  ],
+  "GHSA-jjjh-jjxp-wpff": [
+    "CVE-2022-42003"
+  ],
+  "GHSA-jr27-m4p2-rc6r": [
+    "CVE-2026-30922"
+  ],
+  "GHSA-7r86-cg39-jmmj": [
+    "CVE-2026-27903"
+  ],
+  "GHSA-vc5p-v9hr-52mj": [
+    "CVE-2025-68161"
+  ],
+  "GHSA-25qh-j22f-pwp8": [
+    "CVE-2025-11226"
+  ],
+  "GHSA-43mq-6xmg-29vm": [
+    "CVE-2024-53677"
+  ],
+  "GHSA-5mp6-jrq3-r938": [
+    "CVE-2026-43513"
+  ],
+  "GHSA-qwcr-r2fm-qrc7": [
+    "CVE-2024-45590"
+  ],
+  "GHSA-fv25-8xcx-gqjc": [
+    "CVE-2026-42498"
+  ],
+  "GHSA-4wrc-f8pq-fpqp": [
+    "CVE-2016-1000027"
+  ],
+  "GHSA-mpcw-3j5p-p99x": [],
+  "GHSA-2vgm-wxr3-6w2j": [
+    "CVE-2020-13933"
+  ],
+  "GHSA-v8j6-6c2r-r27c": [
+    "CVE-2021-31805"
+  ],
+  "GHSA-q3mw-pvr8-9ggc": [
+    "CVE-2023-41080"
+  ],
+  "GHSA-gp7f-rwcx-9369": [
+    "CVE-2022-36033"
+  ],
+  "GHSA-qq5r-98hh-rxc9": [
+    "CVE-2026-24733"
+  ],
+  "GHSA-98vv-pw6r-q6q4": [
+    "CVE-2021-23437"
+  ],
+  "GHSA-hp87-p4gw-j4gq": [
+    "CVE-2022-28948"
+  ],
+  "GHSA-mgp5-rv84-w37q": [
+    "CVE-2026-24734"
+  ],
+  "GHSA-9763-4f94-gfch": [],
+  "GHSA-m7cr-m3pv-hgrp": [
+    "CVE-2026-45570"
+  ],
+  "GHSA-37cx-329c-33x3": [
+    "CVE-2026-25934"
+  ],
+  "GHSA-55x5-fj6c-h6m8": [
+    "CVE-2021-43818"
+  ],
+  "DLA-4569-1": [],
+  "GHSA-jgwr-3qm3-26f3": [
+    "CVE-2021-25329"
+  ],
+  "GHSA-8q59-q68h-6hv4": [
+    "CVE-2020-14343"
+  ],
+  "GHSA-389r-gv7p-r3rp": [
+    "CVE-2026-45022"
+  ],
+  "GHSA-42wg-hm62-jcwg": [
+    "CVE-2025-49124"
+  ],
+  "GHSA-f886-m6hf-6m8v": [
+    "CVE-2026-33750"
+  ],
+  "GHSA-m72m-mhq2-9p6c": [
+    "CVE-2021-37714"
+  ],
+  "GHSA-jp4c-xjxw-mgf9": [
+    "CVE-2026-6357"
+  ],
+  "GHSA-g5vr-rgqm-vf78": [
+    "CVE-2024-38819"
+  ],
+  "GHSA-83qj-6fr2-vhqg": [
+    "CVE-2025-24813"
+  ],
+  "GHSA-w573-4hg7-7wgq": [
+    "CVE-2022-38900"
+  ],
+  "GHSA-45x9-q6vj-cqgq": [
+    "CVE-2022-40664"
+  ],
+  "GHSA-vmq6-5m68-f53m": [
+    "CVE-2023-6378"
+  ],
+  "TEMP-0628843-DBAD28": [],
+  "GHSA-vp98-w2p3-mv35": [
+    "CVE-2023-26464"
+  ],
+  "GHSA-4265-ccf5-phj5": [
+    "CVE-2024-26308"
+  ],
+  "GHSA-gc5v-m9x4-r6x2": [
+    "CVE-2026-25645"
+  ],
+  "GHSA-wxr5-93ph-8wr9": [
+    "CVE-2025-48734"
+  ],
+  "DLA-3972-1": [],
+  "GHSA-r29c-68gh-xp6x": [
+    "CVE-2026-41293"
+  ],
+  "GHSA-wc69-rhjr-hc9g": [
+    "CVE-2022-31129"
+  ],
+  "DLA-4105-1": [],
+  "GHSA-26gr-cvq3-qxgf": [
+    "CVE-2020-1957"
+  ],
+  "GHSA-q2q7-5pp4-w6pg": [
+    "CVE-2021-33503"
+  ],
+  "GHSA-58pv-8j8x-9vj2": [
+    "CVE-2026-23949"
+  ],
+  "GHSA-w3w6-26f2-p474": [
+    "CVE-2024-22234"
+  ],
+  "GHSA-8m5q-crqq-6pmf": [
+    "CVE-2012-1592"
+  ],
+  "GHSA-ffmh-x56j-9rc3": [
+    "CVE-2022-31147"
+  ],
+  "GHSA-8fx9-5hx8-crhm": [
+    "CVE-2017-12611"
+  ],
+  "GHSA-f23m-r3pf-42rh": [
+    "CVE-2026-2950"
+  ],
+  "GHSA-w9p3-5cr8-m3jj": [
+    "CVE-2022-23302"
+  ],
+  "GHSA-mj87-hwqh-73pj": [
+    "CVE-2026-40347"
+  ],
+  "GHSA-7rjr-3q55-vv33": [
+    "CVE-2021-45046"
+  ],
+  "GHSA-76p3-8jx3-jpfq": [
+    "CVE-2022-37601"
+  ],
+  "GHSA-7w75-32cg-r6g2": [
+    "CVE-2024-24549"
+  ],
+  "GHSA-4j3c-42xv-3f84": [
+    "CVE-2025-52434"
+  ],
+  "GHSA-cm22-4g7w-348p": [
+    "CVE-2024-43800"
+  ],
+  "GHSA-jc35-q369-45pv": [
+    "CVE-2020-17530"
+  ],
+  "GHSA-9j59-75qj-795w": [
+    "CVE-2022-24303"
+  ],
+  "GHSA-r73j-pqj5-w3x7": [
+    "CVE-2026-42310"
+  ],
+  "GHSA-f6x5-jh6r-wrfv": [
+    "CVE-2025-47914"
+  ],
+  "GHSA-mmmh-wcxm-2wr4": [
+    "CVE-2022-31692"
+  ],
+  "GHSA-7hfm-57qf-j43q": [
+    "CVE-2021-35515"
+  ],
+  "GHSA-x5x7-3v85-wpc4": [
+    "CVE-2017-9804"
+  ],
+  "GHSA-8wh2-6qhj-h7j9": [
+    "CVE-2024-36124"
+  ],
+  "GHSA-4g9r-vxhx-9pgx": [
+    "CVE-2024-25710"
+  ],
+  "GHSA-9gqr-xp86-f87h": [
+    "CVE-2021-23632"
+  ],
+  "GHSA-gm2x-2g9h-ccm8": [
+    "CVE-2026-33762"
+  ],
+  "GHSA-896r-f27r-55mw": [
+    "CVE-2021-3918"
+  ],
+  "GHSA-p22x-g9px-3945": [
+    "CVE-2022-42252"
+  ],
+  "GHSA-27hp-xhwr-wr2m": [
+    "CVE-2024-56337"
+  ],
+  "GHSA-hrpp-h998-j3pp": [
+    "CVE-2022-24999"
+  ],
+  "GHSA-h46c-h94j-95f3": [
+    "CVE-2025-52999"
+  ],
+  "GHSA-wrxv-2j5q-m38w": [
+    "CVE-2022-2309"
+  ],
+  "GHSA-mg83-c7gq-rv5c": [
+    "CVE-2025-22228"
+  ],
+  "GHSA-fp5r-v3w9-4333": [
+    "CVE-2021-4104"
+  ],
+  "GHSA-hgf8-39gv-g3f2": [
+    "CVE-2025-66221"
+  ],
+  "GHSA-w7fw-mjwx-w883": [
+    "CVE-2026-2391"
+  ],
+  "GHSA-599f-7c49-w659": [
+    "CVE-2022-42889"
+  ],
+  "GHSA-58qw-9mgm-455v": [
+    "CVE-2026-3219"
+  ],
+  "GHSA-5m62-pw8w-7w9f": [
+    "CVE-2026-43515"
+  ],
+  "GHSA-cx7f-g6mp-7hqm": [
+    "CVE-2024-38816"
+  ],
+  "GHSA-5j33-cvvr-w245": [
+    "CVE-2024-50379"
+  ],
+  "GHSA-rq2w-37h9-vg94": [
+    "CVE-2022-45143"
+  ],
+  "GHSA-3rfm-jhwj-7488": [
+    "CVE-2022-37603"
+  ],
+  "GHSA-rv64-5gf8-9qq8": [
+    "CVE-2026-34483"
+  ],
+  "GHSA-xxjr-mmjv-4gpg": [
+    "CVE-2025-13465"
+  ],
+  "GHSA-5j98-mcp5-4vw2": [
+    "CVE-2025-64756"
+  ],
+  "GHSA-g4mx-q9vg-27p4": [
+    "CVE-2023-45803"
+  ],
+  "GHSA-3pxv-7cmr-fjr4": [
+    "CVE-2026-34480"
+  ],
+  "GHSA-6pcc-3rfx-4gpm": [
+    "CVE-2018-1000632"
+  ],
+  "GHSA-mw99-9chc-xw7r": [
+    "CVE-2023-49568"
+  ],
+  "GHSA-r6q2-hw4h-h46w": [
+    "CVE-2026-23950"
+  ],
+  "GHSA-v682-8vv8-vpwr": [
+    "CVE-2024-23672"
+  ],
+  "GHSA-pw3c-h7wp-cvhx": [
+    "CVE-2022-22815"
+  ],
+  "GHSA-cf4h-3jhx-xvhq": [
+    "CVE-2021-23358"
+  ],
+  "GHSA-68rp-wp8r-4726": [
+    "CVE-2026-27205"
+  ],
+  "GHSA-hwj3-m3p6-hj38": [
+    "CVE-2020-10683"
+  ],
+  "GHSA-5xp3-jfq3-5q8x": [
+    "CVE-2021-3572"
+  ],
+  "GHSA-m6fv-jmcg-4jfg": [
+    "CVE-2024-43799"
+  ],
+  "GHSA-r679-m633-g7wc": [
+    "CVE-2019-12422"
+  ],
+  "GHSA-hfrx-6qgj-fp6c": [
+    "CVE-2023-24998"
+  ],
+  "GHSA-hhq3-ff78-jv3g": [
+    "CVE-2022-37599"
+  ],
+  "GHSA-xrcv-f9gm-v42c": [
+    "CVE-2022-22816"
+  ],
+  "GHSA-59g5-xgcq-4qw3": [
+    "CVE-2024-53981"
+  ],
+  "GHSA-jf85-cpcp-j695": [
+    "CVE-2019-10744"
+  ],
+  "GHSA-2wrh-6pvc-2jm9": [
+    "CVE-2023-3978"
+  ],
+  "GHSA-r9px-m959-cxf4": [
+    "CVE-2025-21614"
+  ],
+  "GHSA-c4q5-6c82-3qpw": [
+    "CVE-2024-38821"
+  ],
+  "GHSA-3f63-hfp8-52jq": [
+    "CVE-2023-50447"
+  ],
+  "GHSA-83g3-92jg-28cx": [
+    "CVE-2026-26960"
+  ],
+  "GHSA-j2pw-vp55-fqqj": [
+    "CVE-2024-25128"
+  ],
+  "GHSA-344f-f5vg-2jfj": [
+    "CVE-2020-9484"
+  ],
+  "GHSA-2wrp-6fg6-hmc5": [
+    "CVE-2024-22262"
+  ],
+  "GHSA-qxf4-chvg-4r8r": [
+    "CVE-2020-1935"
+  ],
+  "GHSA-h6fc-48rj-7qqh": [
+    "CVE-2026-43512"
+  ],
+  "GHSA-vqfr-h8mv-ghfj": [
+    "CVE-2025-43859"
+  ],
+  "GHSA-rc47-6667-2j5j": [
+    "CVE-2022-25881"
+  ],
+  "GHSA-4cf5-xmhp-3xj7": [
+    "CVE-2022-32532"
+  ],
+  "GHSA-m2vv-5vj5-2hm7": [
+    "CVE-2022-45198"
+  ],
+  "GHSA-hh26-6xwr-ggv7": [
+    "CVE-2022-22970"
+  ],
+  "GHSA-59j4-wjwp-mw9m": [
+    "CVE-2020-13936"
+  ],
+  "GHSA-qcfc-hmrc-59x7": [
+    "CVE-2025-68493"
+  ],
+  "GHSA-vvgc-356p-c3xw": [
+    "CVE-2025-22872"
+  ],
+  "GHSA-f6jp-j6w3-w9hm": [
+    "CVE-2021-41303"
+  ],
+  "GHSA-h2fw-rfh5-95r3": [
+    "CVE-2025-46701"
+  ],
+  "DLA-4485-1": [],
+  "GHSA-pr98-23f8-jwxv": [
+    "CVE-2024-12798"
+  ],
+  "GHSA-c9hw-wf7x-jp9j": [
+    "CVE-2020-1938"
+  ],
+  "GHSA-cr6j-3jp9-rw65": [
+    "CVE-2018-11776"
+  ],
+  "GHSA-44wm-f244-xhp3": [
+    "CVE-2024-28219"
+  ],
+  "GHSA-j39c-c8hj-x4j3": [
+    "CVE-2021-25122"
+  ],
+  "GHSA-36p3-wjmg-h94x": [
+    "CVE-2022-22965"
+  ],
+  "GHSA-4fx9-vc88-q2xc": [],
+  "GHSA-35jh-r3h4-6jhm": [
+    "CVE-2021-23337"
+  ],
+  "GHSA-qccp-gfcp-xxvc": [
+    "CVE-2026-44431"
+  ],
+  "GHSA-f9vj-2wh5-fj8j": [
+    "CVE-2024-49766"
+  ],
+  "GHSA-72hv-8253-57qq": [],
+  "GHSA-p6xc-xr62-6r2g": [
+    "CVE-2021-45105"
+  ],
+  "GHSA-9c47-m6qq-7p4h": [
+    "CVE-2022-46175"
+  ],
+  "GHSA-6p4f-wcwh-5vvm": [
+    "CVE-2026-22745"
+  ],
+  "GHSA-9wv6-86v2-598j": [
+    "CVE-2024-45296"
+  ],
+  "GHSA-f3jh-qvm4-mg39": [
+    "CVE-2024-22257"
+  ],
+  "GHSA-mjmj-j48q-9wg2": [
+    "CVE-2022-1471"
+  ],
+  "GHSA-wh3p-fphp-9h2m": [
+    "CVE-2023-37460"
+  ],
+  "GHSA-6v67-2wr5-gvf4": [
+    "CVE-2024-12801"
+  ],
+  "GHSA-34x7-hfp2-rc4v": [
+    "CVE-2026-24842"
+  ],
+  "GHSA-v778-237x-gjrc": [
+    "CVE-2024-45337"
+  ],
+  "GHSA-7534-mm45-c74v": [
+    "CVE-2021-34552"
+  ],
+  "GHSA-g5mm-vmx4-3rg7": [
+    "CVE-2022-22968"
+  ],
+  "DLA-4085-1": [],
+  "GHSA-p8q5-cvwx-wvwp": [
+    "CVE-2025-24023"
+  ],
+  "GHSA-c4qc-4q9p-m9q9": [
+    "CVE-2026-23901"
+  ],
+  "GHSA-vx3p-948g-6vhq": [
+    "CVE-2021-27290"
+  ],
+  "GHSA-6w4m-2xhg-2658": [
+    "CVE-2022-37454"
+  ],
+  "GHSA-h3gc-qfqq-6h8f": [
+    "CVE-2025-48988"
+  ],
+  "GHSA-9ppj-qmqm-q256": [
+    "CVE-2026-31802"
+  ],
+  "GHSA-wpqr-jcpx-745r": [
+    "CVE-2022-31116"
+  ],
+  "GHSA-7x9j-7223-rg5m": [
+    "CVE-2016-1000031"
+  ],
+  "GHSA-g6ph-x5wf-g337": [
+    "CVE-2022-4244"
+  ],
+  "GHSA-29mw-wpgm-hmr9": [
+    "CVE-2020-28500"
+  ],
+  "GHSA-8489-44mv-ggj8": [
+    "CVE-2021-44832"
+  ],
+  "GHSA-2x5j-vhc8-9cwm": [
+    "CVE-2025-8556"
+  ],
+  "GHSA-crv7-7245-f45f": [
+    "CVE-2021-35516"
+  ],
+  "GHSA-rrj2-ph5q-jxw2": [
+    "CVE-2025-3573"
+  ],
+  "GHSA-j7hp-h8jx-5ppr": [
+    "CVE-2023-4863",
+    "CVE-2023-5129"
+  ],
+  "GHSA-65pc-fj4g-8rjx": [
+    "CVE-2026-45409"
+  ],
+  "GHSA-m3xc-h892-ggx6": [
+    "CVE-2026-44740"
+  ],
+  "GHSA-x873-6rgc-94jc": [
+    "CVE-2023-20862"
+  ],
+  "GHSA-72w9-fcj5-3fcg": [
+    "CVE-2020-11989"
+  ],
+  "GHSA-qxp5-gwg8-xv66": [
+    "CVE-2025-22870"
+  ],
+  "GHSA-3ppc-4f35-3m26": [
+    "CVE-2026-26996"
+  ],
+  "GHSA-fm67-cv37-96ff": [
+    "CVE-2022-31117"
+  ],
+  "GHSA-pq67-6m6q-mj2v": [
+    "CVE-2025-50181"
+  ],
+  "GHSA-9m89-8frq-c98c": [
+    "CVE-2026-43514"
+  ],
+  "GHSA-qppj-fm5r-hxr3": [
+    "CVE-2023-44487"
+  ],
+  "GHSA-cx63-2mw6-8hw5": [
+    "CVE-2024-6345"
+  ],
+  "GHSA-gwrp-pvrq-jmwv": [
+    "CVE-2021-29425"
+  ],
+  "GHSA-4g42-gqrg-4633": [
+    "CVE-2023-34396"
+  ],
+  "GHSA-4gc7-5j7h-4qph": [
+    "CVE-2024-38820"
+  ],
+  "GHSA-v2v4-37r5-5v8g": [
+    "CVE-2026-42338"
+  ],
+  "GHSA-r936-gwx5-v52f": [
+    "CVE-2025-41242"
+  ],
+  "GHSA-xx7v-hqxh-cjr9": [
+    "CVE-2025-64775"
+  ],
+  "GHSA-rhgr-952r-6p8q": [
+    "CVE-2022-29599"
+  ],
+  "TEMP-0841856-B18BAF": [],
+  "GHSA-hcg3-q754-cr77": [
+    "CVE-2025-22869"
+  ],
+  "GHSA-449p-3h89-pw88": [
+    "CVE-2023-49569"
+  ],
+  "GHSA-qqpg-mvqg-649v": [
+    "CVE-2026-1225"
+  ],
+  "GHSA-wjx4-4jcj-g98j": [
+    "CVE-2026-42308"
+  ],
+  "GHSA-34jh-p97f-mpxf": [
+    "CVE-2024-37891"
+  ],
+  "GHSA-v6h2-p8h4-qcjw": [
+    "CVE-2025-5889"
+  ],
+  "GHSA-5rjg-fvgr-3xxf": [
+    "CVE-2025-47273"
+  ],
+  "GHSA-mf92-479x-3373": [
+    "CVE-2026-22732"
+  ],
+  "GHSA-jc7h-c423-mpjc": [
+    "CVE-2023-46749"
+  ],
+  "GHSA-f7vh-qwp3-x37m": [
+    "CVE-2022-23307"
+  ],
+  "GHSA-ccp5-gg58-pxfm": [
+    "CVE-2019-0233"
+  ],
+  "GHSA-2g68-c3qc-8985": [
+    "CVE-2024-34069"
+  ],
+  "GHSA-r6j3-px5g-cq3x": [
+    "CVE-2023-45648"
+  ],
+  "GHSA-2jv5-9r88-3w3p": [
+    "CVE-2024-24762"
+  ],
+  "GHSA-rqph-vqwm-22vc": [
+    "CVE-2022-22971"
+  ]
+}
