@@ -28,8 +28,10 @@ Shared database helper - not sure where this is used
 Kaniko template files - can be ignored
 ##### workflows
 Core directory - the windmil workflow definition files
+----
 ### labs
 Infrastructure-as-Code setup of the namespaces in RKE2 and other setup required for the lab environments
 
+----
 ### windmill
 Windmill deployment via helm
