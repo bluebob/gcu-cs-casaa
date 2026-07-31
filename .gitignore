@@ -263,3 +263,4 @@ terraform.tfstate*
 # Degree Project Sanitization
 .claude/
 FILE-SANITISE.md
+.antigravitycli

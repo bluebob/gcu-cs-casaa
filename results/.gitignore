@@ -1,5 +1,4 @@
 setup.env
 __pycache__/
 .venv/
-output/
 *.pyc
